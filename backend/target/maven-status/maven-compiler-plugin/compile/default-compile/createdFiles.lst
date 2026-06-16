@@ -1,0 +1,5 @@
+com\example\healthcare\repository\UserRepository.class
+com\example\healthcare\HealthcareApplication.class
+com\example\healthcare\controller\UserController.class
+com\example\healthcare\model\User.class
+com\example\healthcare\controller\AuthController.class
